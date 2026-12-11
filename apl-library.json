@@ -1,0 +1,20 @@
+{
+  "name": "compliance_trestle",
+  "package": "compliance-trestle",
+  "version": "1.0.0",
+  "title": "مكتبة compliance_trestle للغة APL",
+  "description": "مكتبة trestle للغة APL. كلمات عربية للغة APL تلف حزمة trestle.",
+  "entry": "compliance_trestle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "compliance-trestle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "compliance_trestle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-compliance_trestle"
+}
